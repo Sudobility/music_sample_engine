@@ -6,7 +6,7 @@
       "name": "@sudobility/music_sample_engine",
       "devDependencies": {
         "@eslint/js": "~10.0.1",
-        "@sudobility/music_player": "^0.1.92",
+        "@sudobility/music_player": "^0.1.93",
         "@sudobility/music_types": "^0.13.74",
         "@types/node": "~26.6.5",
         "@typescript-eslint/eslint-plugin": "~8.72.0",
@@ -20,7 +20,7 @@
         "vitest": "~4.1.12",
       },
       "peerDependencies": {
-        "@sudobility/music_player": "^0.1.92",
+        "@sudobility/music_player": "^0.1.93",
         "@sudobility/music_types": "^0.13.74",
         "@sudobility/types": "^1.11.3",
         "react-native-audio-api": ">=0.13.0",
@@ -105,7 +105,7 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@sudobility/music_player": ["@sudobility/music_player@0.1.92", "https://npm.pkg.github.com/download/@sudobility/music_player/0.1.92/f25ccf9a6609bcde3d9e570eae9f614eb5d79a94", { "peerDependencies": { "@sudobility/music_types": "^0.13.73", "@sudobility/types": "^1.11.3", "react": ">=18.0.0" } }, "sha512-1spOic+yNhSIdgMkoZwyz62Ym3/ZyGL/Y/PLSWp30XABdJF6XClPbHfVh8eMlRV9Mr2Lz4jt1Zkj47i8J/+Yvg=="],
+    "@sudobility/music_player": ["@sudobility/music_player@0.1.93", "https://npm.pkg.github.com/download/@sudobility/music_player/0.1.93/b4112d0476b289a36cd7cdd284eb96cba96a1ba9", { "peerDependencies": { "@sudobility/music_types": "^0.13.74", "@sudobility/types": "^1.11.3", "react": ">=18.0.0" } }, "sha512-DyTkEgHwMI5S55pjcUIJQZG7I91OujopESvKr4XXlGrUl8Ycse9w+I9krTSQGpyW0QhvM5vyJe+8zU5LDa+mvw=="],
 
     "@sudobility/music_types": ["@sudobility/music_types@0.13.74", "https://npm.pkg.github.com/download/@sudobility/music_types/0.13.74/dbbe0d565fb0eaf26d7c1bd4edad98aa6f0d1f59", { "peerDependencies": { "@sudobility/types": "^1.11.3", "immer": "^10.0.0 || ^11.0.0", "zod": "^4.0.0" } }, "sha512-UeBcTDe4ArdZFCqiWH1O/ZAMvWr2Ziz08H0Xxav6OlJF0JmV62CeWCFG46Z10io9579TdO7MtQMUjICXOI5aMA=="],
 
